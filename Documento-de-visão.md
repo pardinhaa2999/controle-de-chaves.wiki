@@ -22,7 +22,7 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 |cujo impacto é|atrasar aula, não ter limpeza dos ambientes, não saber com quem está a chave e trocas de fechadura|
 |e uma boa solução seria|uma aplição web para o cadastro das entregas e posse das chaves
 
-#  2.3 Instrução de posição do produto
+## 2.3 Instrução de posição do produto
 |para|o corpo docente e responsáveis|
 |----|------------------------------|
 |que|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
@@ -40,7 +40,7 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 |Equipe de Gestão de Projeto|Estudantes do fpi campus angical da disciplina de GPP.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
 |Clientes|Centro de Ensino Médio 01 do Gama.|Disponibilizar informações sobre os alunos .|
 
-# 3.2 Principais necessidades da parte interessada
+## 3.2 Principais necessidades da parte interessada
 |Necessidade|Prioridade|Interesses|Solução atual|Solução proposta|
 |-----------|----------|----------|-------------|----------------|
 |Gerir a vida acadêmica dos alunos.|Alta|Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas.|Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
