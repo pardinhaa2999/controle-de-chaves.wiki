@@ -16,15 +16,12 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
  
 # 2.2 Descrições de Casos de Uso
 
-|Caso de Uso|Descrição|
+|Caso de uso|descrição|
 |-----------|---------|
-|UC01 - Manter alunos|Criar, alterar ou deletar um aluno.|
-|UC02 - Registrar advertência|Registrar uma nova advertência para um aluno.|
-|UC03 - Registrar suspensões|Registrar uma nova suspensão para um aluno.|
-|UC04 - Registrar notificação|Registrar notificação para aluno.|
-|UC05 - Manter Responsáveis|Criar, alterar ou deletar um responsável de um aluno|
-|UC06 - Consultar aluno|Fazer a busca pelo o histórico de um aluno.|
-|UC07 - Visualizar número de faltas|Acessar o número de faltas de um determinado aluno.|
-|UC08 - Visualizar Boletim|Acessar o boletim de um determinado aluno.|
-|UC09 - Visualizar advertências/suspensões|Acessar o número de advertências/suspensões de um determinado aluno.|
-|UC10 - Dar nota|Adicionar notas dos alunos.|
+|UC01 -solicitar autorização|solicitar autorização da chave para o servidor|
+|UC02 - consultar posse da chave| saber com quem esta a chave
+|UC02 - cadastrar posse da chave|cadastrar a entrega da chave para o usuario
+|UC03 - retirar posse da chave|cadastrar a devolução da chave do usuario|
+|UC04 -transferir posse da chave|transferir a posse da chave do usuario para outro usuario|
+|UC05 - autorizar posse da chave|autorizar a posse da chave para o usuraio|
+|UC06 - manter chave|consultar,autorizar e registrar a posse da chave|
