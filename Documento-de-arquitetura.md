@@ -20,8 +20,8 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |-----------|---------|
 |UC01 -solicitar autorização|solicitar autorização da chave para o servidor|
 |UC02 - consultar posse da chave| saber com quem esta a chave
-|UC02 - cadastrar posse da chave|cadastrar a entrega da chave para o usuario
-|UC03 - retirar posse da chave|cadastrar a devolução da chave do usuario|
-|UC04 -transferir posse da chave|transferir a posse da chave do usuario para outro usuario|
-|UC05 - autorizar posse da chave|autorizar a posse da chave para o usuraio|
-|UC06 - manter chave|consultar,autorizar e registrar a posse da chave|
+|UC03 - cadastrar posse da chave|cadastrar a entrega da chave para o usuario
+|UC04 - retirar posse da chave|cadastrar a devolução da chave do usuario|
+|UC05 -transferir posse da chave|transferir a posse da chave do usuario para outro usuario|
+|UC06 - autorizar posse da chave|autorizar a posse da chave para o usuraio|
+|UC07 - manter chave|consultar,autorizar e registrar a posse da chave|
