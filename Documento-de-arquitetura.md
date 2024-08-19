@@ -13,8 +13,8 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |Usuário|É o perfil comum de acesso ao sistema: de alunos e terceirizados|
 |servidor|docentes| e técnicos Administrativos.|
 |vigilante|perfil responsável por gerenciar posse das chaves.|
- 
-# 2.2 Descrições de Casos de Uso
+
+2 Descrições de Casos de Uso
 
 |Caso de uso|descrição|
 |-----------|---------|
@@ -25,3 +25,14 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |UC05 -transferir posse da chave|transferir a posse da chave do usuario para outro usuario|
 |UC06 - autorizar posse da chave|autorizar a posse da chave para o usuraio|
 |UC07 - manter chave|consultar,autorizar e registrar a posse da chave|
+# 3. visão Lógica
+## 3.1 Classes 
+![Diagrama de Classe - versao2 drawio]
+(
+
+
+
+
+## 3.2 Colaboração entre Class 
+* O objetivo deste tópico é apresentar as principais colaborações entre as class para executar suas funções dentro do sisitema.
+### 3.2.1 Cartão CRC
