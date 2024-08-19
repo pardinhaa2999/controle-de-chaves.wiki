@@ -27,12 +27,10 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |UC07 - manter chave|consultar,autorizar e registrar a posse da chave|
 # 3. visão Lógica
 ## 3.1 Classes 
-![Diagrama de Classe - versao2 drawio]
-(
+
+![aula2 drawio (1)](https://github.com/user-attachments/assets/7cbaa56d-470d-41c7-9e09-1dfb1db77136)
 
 
-
-
-## 3.2 Colaboração entre Class 
+## 3.2 Colaboração entre Classe
 * O objetivo deste tópico é apresentar as principais colaborações entre as class para executar suas funções dentro do sisitema.
 ### 3.2.1 Cartão CRC
