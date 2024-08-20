@@ -34,3 +34,4 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 3.2 Colaboração entre Classe
 * O objetivo deste tópico é apresentar as principais colaborações entre as class para executar suas funções dentro do sisitema.
 ### 3.2.1 Cartão CRC
+![Posse,Chave](https://github.com/user-attachments/assets/2bddedae-46ff-4798-b8ab-a6b2dab8fcb4)
