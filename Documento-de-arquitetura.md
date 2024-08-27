@@ -58,19 +58,19 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 
 **Responsabilidades**: pesquisar() - Pesquisar a posse da chave.
 - Se uma chave foi informada,Verificar se a chave existe.
--Exibir os dados do Usuário que está com a chave.
--Caso contrário, se um usuário for informado,Verificar se esse usuário existe.
--Exibir os dados da chave que está de posse do usuário.
+- Exibir os dados do Usuário que está com a chave.
+- Caso contrário, se um usuário for informado,Verificar se esse usuário existe.
+- Exibir os dados da chave que está de posse do usuário.
 
 **Responsabilidades**: emAberto() - Listar todas as chaves não devolvidas.
--Filtrar as posses que não tem  data de devolução registrados.
--Retornar as posses que estão em aberto.
+- Filtrar as posses que não tem  data de devolução registrados.
+- Retornar as posses que estão em aberto.
 
 **Responsabilidades**: notificação() - Gerar notificação para todos os usuários que não devolveram as chaves.
--Exibir o registro onde todas as chaves retiradas são registradas.
--caso a chave não for devolvida revise o registro de controle de chaves e identifique todas as chaves não devolvidas dentro do prazo.
+- Exibir o registro onde todas as chaves retiradas são registradas.
+- caso a chave não for devolvida revise o registro de controle de chaves e identifique todas as chaves não devolvidas dentro do prazo.
 
 
 
 **Responsabilidades**: transferir() - transferir a posse de uma chave para outro usuário.
--
+- Certifica-se de que a pessoa que vai receber a chave está autorizada a possui-la.
