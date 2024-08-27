@@ -73,4 +73,5 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 
 
 **Responsabilidades**: transferir() - transferir a posse de uma chave para outro usuário.
-- Certifica-se de que a pessoa que vai receber a chave está autorizada a possui-la.
+- Certifique-se de que a pessoa que vai receber a chave está autorizada a possui-la.
+- Tenha certeza se a pessoa que está recebendo a chave é de fato quem diz ser.
