@@ -20,10 +20,10 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 |-----------|---------|
 |UC01 -solicitar autorização|solicitar autorização da chave para o servidor|
 |UC02 - consultar posse da chave| saber com quem esta a chave
-|UC03 - cadastrar posse da chave|cadastrar a entrega da chave para o usuario
-|UC04 - retirar posse da chave|cadastrar a devolução da chave do usuario|
-|UC05 -transferir posse da chave|transferir a posse da chave do usuario para outro usuario|
-|UC06 - autorizar posse da chave|autorizar a posse da chave para o usuraio|
+|UC03 - cadastrar posse da chave|cadastrar a entrega da chave para o usuário
+|UC04 - retirar posse da chave|cadastrar a devolução da chave do usuário|
+|UC05 -transferir posse da chave|transferir a posse da chave do usuário para outro usuário|
+|UC06 - autorizar posse da chave|autorizar a posse da chave para o usuário|
 |UC07 - manter chave|consultar,autorizar e registrar a posse da chave|
 # 3. visão Lógica
 ## 3.1 Classes 
@@ -35,3 +35,23 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 * O objetivo deste tópico é apresentar as principais colaborações entre as class para executar suas funções dentro do sisitema.
 ### 3.2.1 Cartão CRC
 ![Posse,Chave](https://github.com/user-attachments/assets/2bddedae-46ff-4798-b8ab-a6b2dab8fcb4)
+
+
+## 3.2.2 Lógica das Responsabilidades
+**Classe**: posse
+
+**Responsabilidade**: cadastrar( ) - cadastrar a posse de uma chave para um usuário.
+- Verificar se o usuário(matrícula) existe.
+- Criar objeto usuário.
+- Verificar se a chave(código) existe.
+- Criar objeto chave.
+- Verificar se a chave está disponível.
+- Verificar se o usuário tem  autorização.
+- Validar usuário com senha.
+- Add data de entregada da chave.
+- Mudar a chave para indisponível.
+
+**Responsabilidade**: devolver() - retirar a posse da chave de um usuário.
+- Verificar se a chave(código) existe.
+- Add data de devolução de chave.
+- Mudar a Chave para disponível.
