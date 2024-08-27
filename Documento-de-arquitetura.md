@@ -55,3 +55,18 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 - Verificar se a chave(código) existe.
 - Add data de devolução de chave.
 - Mudar a Chave para disponível.
+
+**Responsabilidades**: pesquisar() - Pesquisar a posse da chave.
+- Se uma chave foi informada,Verificar se a chave existe.
+-Exibir os dados do Usuário que está com a chave.
+-Caso contrário, se um usuário for informado,Verificar se esse usuário existe.
+-Exibir os dados da chave que está de posse do usuário.
+
+**Responsabilidades**: emAberto() - Listar todas as chaves não devolvidas.
+-
+
+**Responsabilidades**: notificação() - Gerar notificação para todos os usuários que não devolveram as chaves.
+-
+
+**Responsabilidades**: transferir() - transferir a posse de uma chave para outro usuário.
+-
