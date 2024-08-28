@@ -68,7 +68,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 
 **Responsabilidades**: notificação() - Gerar notificação para todos os usuários que não devolveram as chaves.
 - Exibir o registro onde todas as chaves retiradas são registradas.
-- caso a chave não for devolvida revise o registro de controle de chaves e identifique todas as chaves não devolvidas dentro do prazo.
+- Caso a chave não for devolvida revise o registro de controle de chaves e identifique todas as chaves não devolvidas dentro do prazo.
 
 
 
